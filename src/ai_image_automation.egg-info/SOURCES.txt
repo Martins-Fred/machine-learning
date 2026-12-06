@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/ai_image_automation.egg-info/PKG-INFO
+src/ai_image_automation.egg-info/SOURCES.txt
+src/ai_image_automation.egg-info/dependency_links.txt
+src/ai_image_automation.egg-info/entry_points.txt
+src/ai_image_automation.egg-info/requires.txt
+src/ai_image_automation.egg-info/top_level.txt
+src/image_automation/__init__.py
+src/image_automation/backends.py
+src/image_automation/cli.py
+tests/test_project.py
