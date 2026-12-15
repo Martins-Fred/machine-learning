@@ -1,0 +1,2 @@
+[console_scripts]
+image-automation = image_automation.cli:main
