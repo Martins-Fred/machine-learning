@@ -1,2 +1,3 @@
 # machine-learning
-Applied machine learning and AI projects.
+
+My practical machine learning and AI projects.
