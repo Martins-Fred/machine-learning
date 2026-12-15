@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Sunny Spoon",
+    "food": "tomato",
+    "style": "garden"
+  },
+  {
+    "name": "Little Loaf",
+    "food": "bakery",
+    "style": "sunrise"
+  },
+  {
+    "name": "Northstar Coffee",
+    "food": "coffee",
+    "style": "berry"
+  }
+]
